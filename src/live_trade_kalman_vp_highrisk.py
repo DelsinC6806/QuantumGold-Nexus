@@ -23,6 +23,7 @@ MAX_ALLOWED_SPREAD_PIPS = {
     "NAS100": 16.0,
     "EURJPY": 4.0,
     "XAUUSD": 8.0,
+    "US30": 16.0,
     "BTCUSD": 400.0,
 }
 
@@ -31,6 +32,7 @@ MAX_SLIPPAGE_PIPS = {
     "NAS100": 16.0,
     "EURJPY": 3.0,
     "XAUUSD": 8.0,
+    "US30": 16.0,
     "BTCUSD": 200.0,
 }
 
@@ -60,6 +62,7 @@ EURJPY_BLOCKED_SLOTS = {
 
 SYMBOL_BLOCKED_SLOTS_HKT = {
     "NAS100": US500_NAS100_BLOCKED_SLOTS_HKT,
+    "US30": US500_NAS100_BLOCKED_SLOTS_HKT,
     "XAUUSD": GOLD_BLOCKED_SLOTS_HKT,
     "EURJPY": EURJPY_BLOCKED_SLOTS,
 }
@@ -68,7 +71,7 @@ instances = [
     {
         "mt5_path": "C:/Program Files/MetaTrader 5/terminal64.exe",
         "instance_name": "FundingPips",
-        "symbol": ["NAS100", "XAUUSD", "EURJPY"],
+        "symbol": ["NAS100", "XAUUSD"],
         "trading_company": "Pepperstone",
         "percentage_of_risk": 0.02,
         "trade_count": 0,

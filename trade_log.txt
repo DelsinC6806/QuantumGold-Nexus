@@ -4670,3 +4670,768 @@ Timestamp: 2026-11-17 16:00:00
 ----------------------------------------
 =======
 >>>>>>> 1cf10d021c960f17721554d2fc2770fd809f6a5c
+Trade Executed:
+Symbol: NAS100
+Action: SELL
+Lot Size: 0.2
+Executed Price: 0.0
+Stop-Loss: 27225.9
+Take-Profit: 27084.2
+Timestamp: 2026-11-17 17:00:00
+----------------------------------------
+Trade Executed:
+Symbol: EURJPY
+Action: SELL
+Lot Size: 0.22
+Executed Price: 0.0
+Stop-Loss: 175.11
+Take-Profit: 174.868
+Timestamp: 2026-11-17 17:00:01
+----------------------------------------
+Trade Executed:
+Symbol: EURJPY
+Action: SELL
+Lot Size: 0.23
+Executed Price: 0.0
+Stop-Loss: 174.945
+Take-Profit: 174.703
+Timestamp: 2026-11-17 17:15:00
+----------------------------------------
+Trade Executed:
+Symbol: NAS100
+Action: SELL
+Lot Size: 0.2
+Executed Price: 0.0
+Stop-Loss: 27076.1
+Take-Profit: 26927.5
+Timestamp: 2026-11-17 17:30:00
+----------------------------------------
+Trade Executed:
+Symbol: XAUUSD
+Action: BUY
+Lot Size: 0.01
+Executed Price: 0.0
+Stop-Loss: 3858.11
+Take-Profit: 3888.22
+Timestamp: 2026-11-18 00:15:00
+----------------------------------------
+Trade Executed:
+Symbol: NAS100
+Action: SELL
+Lot Size: 0.1
+Executed Price: 0.0
+Stop-Loss: 26949.6
+Take-Profit: 26627.1
+Timestamp: 2026-11-18 00:45:00
+----------------------------------------
+Trade Executed:
+Symbol: NAS100
+Action: SELL
+Lot Size: 0.1
+Executed Price: 0.0
+Stop-Loss: 27006.5
+Take-Profit: 26653.9
+Timestamp: 2026-11-18 01:15:00
+----------------------------------------
+Trade Executed:
+Symbol: NAS100
+Action: SELL
+Lot Size: 0.1
+Executed Price: 0.0
+Stop-Loss: 27112.6
+Take-Profit: 26753.2
+Timestamp: 2026-11-18 01:30:00
+----------------------------------------
+Trade Executed:
+Symbol: EURJPY
+Action: BUY
+Lot Size: 0.17
+Executed Price: 0.0
+Stop-Loss: 175.367
+Take-Profit: 175.668
+Timestamp: 2026-11-18 02:15:00
+----------------------------------------
+Trade Executed:
+Symbol: NAS100
+Action: BUY
+Lot Size: 0.1
+Executed Price: 0.0
+Stop-Loss: 27217.3
+Take-Profit: 27561.8
+Timestamp: 2026-11-18 07:30:00
+----------------------------------------
+Trade Executed:
+Symbol: XAUUSD
+Action: SELL
+Lot Size: 0.02
+Executed Price: 0.0
+Stop-Loss: 3837.08
+Take-Profit: 3821.26
+Timestamp: 2026-11-18 08:30:00
+----------------------------------------
+Trade Executed:
+Symbol: XAUUSD
+Action: SELL
+Lot Size: 0.01
+Executed Price: 0.0
+Stop-Loss: 3824.53
+Take-Profit: 3806.85
+Timestamp: 2026-11-18 08:45:00
+----------------------------------------
+Trade Executed:
+Symbol: XAUUSD
+Action: SELL
+Lot Size: 0.01
+Executed Price: 0.0
+Stop-Loss: 3828.59
+Take-Profit: 3808.86
+Timestamp: 2026-11-18 09:15:00
+----------------------------------------
+Trade Executed:
+Symbol: XAUUSD
+Action: SELL
+Lot Size: 0.01
+Executed Price: 0.0
+Stop-Loss: 3818.4
+Take-Profit: 3794.83
+Timestamp: 2026-11-18 09:45:00
+----------------------------------------
+Trade Executed:
+Symbol: XAUUSD
+Action: SELL
+Lot Size: 0.01
+Executed Price: 0.0
+Stop-Loss: 3814.56
+Take-Profit: 3785.94
+Timestamp: 2026-11-18 10:15:00
+----------------------------------------
+Trade Executed:
+Symbol: XAUUSD
+Action: SELL
+Lot Size: 0.01
+Executed Price: 0.0
+Stop-Loss: 3808.58
+Take-Profit: 3771.48
+Timestamp: 2026-11-18 11:45:00
+----------------------------------------
+Trade Executed:
+Symbol: XAUUSD
+Action: SELL
+Lot Size: 0.01
+Executed Price: 0.0
+Stop-Loss: 3781.4
+Take-Profit: 3762.25
+Timestamp: 2026-11-18 15:15:00
+----------------------------------------
+Trade Executed:
+Symbol: EURJPY
+Action: SELL
+Lot Size: 0.22
+Executed Price: 0.0
+Stop-Loss: 174.832
+Take-Profit: 174.588
+Timestamp: 2026-11-18 15:45:00
+----------------------------------------
+Trade Executed:
+Symbol: EURJPY
+Action: SELL
+Lot Size: 0.22
+Executed Price: 0.0
+Stop-Loss: 174.956
+Take-Profit: 174.712
+Timestamp: 2026-11-18 16:00:00
+----------------------------------------
+Trade Executed:
+Symbol: XAUUSD
+Action: SELL
+Lot Size: 0.01
+Executed Price: 0.0
+Stop-Loss: 3768.93
+Take-Profit: 3750.15
+Timestamp: 2026-11-18 16:15:00
+----------------------------------------
+Trade Executed:
+Symbol: XAUUSD
+Action: SELL
+Lot Size: 0.01
+Executed Price: 0.0
+Stop-Loss: 3776.69
+Take-Profit: 3755.9
+Timestamp: 2026-11-18 16:30:00
+----------------------------------------
+Trade Executed:
+Symbol: EURJPY
+Action: SELL
+Lot Size: 0.19
+Executed Price: 0.0
+Stop-Loss: 174.76
+Take-Profit: 174.465
+Timestamp: 2026-11-18 16:30:01
+----------------------------------------
+Trade Executed:
+Symbol: EURJPY
+Action: SELL
+Lot Size: 0.17
+Executed Price: 0.0
+Stop-Loss: 174.696
+Take-Profit: 174.373
+Timestamp: 2026-11-18 17:15:00
+----------------------------------------
+Trade Executed:
+Symbol: EURJPY
+Action: SELL
+Lot Size: 0.16
+Executed Price: 0.0
+Stop-Loss: 174.811
+Take-Profit: 174.476
+Timestamp: 2026-11-18 17:30:00
+----------------------------------------
+Trade Executed:
+Symbol: XAUUSD
+Action: SELL
+Lot Size: 0.01
+Executed Price: 0.0
+Stop-Loss: 3771.76
+Take-Profit: 3749.36
+Timestamp: 2026-11-18 19:15:00
+----------------------------------------
+Trade Executed:
+Symbol: XAUUSD
+Action: SELL
+Lot Size: 0.01
+Executed Price: 0.0
+Stop-Loss: 3759.68
+Take-Profit: 3738.65
+Timestamp: 2026-11-18 20:45:00
+----------------------------------------
+Trade Executed:
+Symbol: XAUUSD
+Action: SELL
+Lot Size: 0.01
+Executed Price: 0.0
+Stop-Loss: 3780.01
+Take-Profit: 3759.28
+Timestamp: 2026-11-18 21:15:00
+----------------------------------------
+Trade Executed:
+Symbol: XAUUSD
+Action: SELL
+Lot Size: 0.01
+Executed Price: 0.0
+Stop-Loss: 3770.26
+Take-Profit: 3738.62
+Timestamp: 2026-11-18 23:30:00
+----------------------------------------
+Trade Executed:
+Symbol: XAUUSD
+Action: SELL
+Lot Size: 0.01
+Executed Price: 0.0
+Stop-Loss: 3755.31
+Take-Profit: 3724.41
+Timestamp: 2026-11-19 00:30:00
+----------------------------------------
+Trade Executed:
+Symbol: NAS100
+Action: SELL
+Lot Size: 0.1
+Executed Price: 0.0
+Stop-Loss: 27191.3
+Take-Profit: 26930.6
+Timestamp: 2026-11-19 04:45:00
+----------------------------------------
+Trade Executed:
+Symbol: NAS100
+Action: BUY
+Lot Size: 0.1
+Executed Price: 0.0
+Stop-Loss: 27258.4
+Take-Profit: 27472.4
+Timestamp: 2026-11-19 08:00:00
+----------------------------------------
+Trade Executed:
+Symbol: NAS100
+Action: BUY
+Lot Size: 0.1
+Executed Price: 0.0
+Stop-Loss: 27392.6
+Take-Profit: 27601.4
+Timestamp: 2026-11-19 08:45:00
+----------------------------------------
+Trade Executed:
+Symbol: NAS100
+Action: BUY
+Lot Size: 0.1
+Executed Price: 0.0
+Stop-Loss: 27206.2
+Take-Profit: 27475.5
+Timestamp: 2026-11-19 09:30:00
+----------------------------------------
+Trade Executed:
+Symbol: XAUUSD
+Action: SELL
+Lot Size: 0.01
+Executed Price: 0.0
+Stop-Loss: 3711.31
+Take-Profit: 3682.49
+Timestamp: 2026-11-19 11:15:00
+----------------------------------------
+Trade Executed:
+Symbol: XAUUSD
+Action: SELL
+Lot Size: 0.01
+Executed Price: 0.0
+Stop-Loss: 3726.18
+Take-Profit: 3694.76
+Timestamp: 2026-11-19 11:30:00
+----------------------------------------
+Trade Executed:
+Symbol: XAUUSD
+Action: SELL
+Lot Size: 0.01
+Executed Price: 0.0
+Stop-Loss: 3741.35
+Take-Profit: 3706.85
+Timestamp: 2026-11-19 12:15:00
+----------------------------------------
+Trade Executed:
+Symbol: NAS100
+Action: BUY
+Lot Size: 0.1
+Executed Price: 0.0
+Stop-Loss: 27323.8
+Take-Profit: 27531.1
+Timestamp: 2026-11-19 12:30:00
+----------------------------------------
+Trade Executed:
+Symbol: EURJPY
+Action: BUY
+Lot Size: 0.23
+Executed Price: 0.0
+Stop-Loss: 174.85
+Take-Profit: 175.081
+Timestamp: 2026-11-19 12:30:01
+----------------------------------------
+Trade Executed:
+Symbol: NAS100
+Action: BUY
+Lot Size: 0.2
+Executed Price: 0.0
+Stop-Loss: 27485.9
+Take-Profit: 27649.9
+Timestamp: 2026-11-19 14:45:00
+----------------------------------------
+Trade Executed:
+Symbol: NAS100
+Action: BUY
+Lot Size: 0.2
+Executed Price: 0.0
+Stop-Loss: 27526.5
+Take-Profit: 27685.9
+Timestamp: 2026-11-19 15:15:00
+----------------------------------------
+Trade Executed:
+Symbol: EURJPY
+Action: BUY
+Lot Size: 0.36
+Executed Price: 0.0
+Stop-Loss: 175.106
+Take-Profit: 175.266
+Timestamp: 2026-11-19 15:15:01
+----------------------------------------
+Trade Executed:
+Symbol: EURJPY
+Action: BUY
+Lot Size: 0.37
+Executed Price: 0.0
+Stop-Loss: 175.215
+Take-Profit: 175.375
+Timestamp: 2026-11-19 15:30:00
+----------------------------------------
+Trade Executed:
+Symbol: EURJPY
+Action: BUY
+Lot Size: 0.27
+Executed Price: 0.0
+Stop-Loss: 175.314
+Take-Profit: 175.542
+Timestamp: 2026-11-19 16:00:00
+----------------------------------------
+Trade Executed:
+Symbol: EURJPY
+Action: BUY
+Lot Size: 0.23
+Executed Price: 0.0
+Stop-Loss: 175.419
+Take-Profit: 175.696
+Timestamp: 2026-11-19 16:15:00
+----------------------------------------
+Trade Executed:
+Symbol: EURJPY
+Action: BUY
+Lot Size: 0.15
+Executed Price: 0.0
+Stop-Loss: 175.64
+Take-Profit: 176.054
+Timestamp: 2026-11-19 17:15:00
+----------------------------------------
+Trade Executed:
+Symbol: NAS100
+Action: BUY
+Lot Size: 0.2
+Executed Price: 0.0
+Stop-Loss: 27607.1
+Take-Profit: 27763.3
+Timestamp: 2026-11-19 18:30:00
+----------------------------------------
+Trade Executed:
+Symbol: EURJPY
+Action: BUY
+Lot Size: 0.11
+Executed Price: 0.0
+Stop-Loss: 175.806
+Take-Profit: 176.409
+Timestamp: 2026-11-19 19:00:00
+----------------------------------------
+Trade Executed:
+Symbol: EURJPY
+Action: BUY
+Lot Size: 0.12
+Executed Price: 0.0
+Stop-Loss: 175.599
+Take-Profit: 176.156
+Timestamp: 2026-11-19 19:45:00
+----------------------------------------
+Trade Executed:
+Symbol: XAUUSD
+Action: SELL
+Lot Size: 0.02
+Executed Price: 0.0
+Stop-Loss: 3720.76
+Take-Profit: 3701.56
+Timestamp: 2026-11-19 20:45:00
+----------------------------------------
+Trade Executed:
+Symbol: XAUUSD
+Action: SELL
+Lot Size: 0.02
+Executed Price: 0.0
+Stop-Loss: 3725.86
+Take-Profit: 3706.81
+Timestamp: 2026-11-19 21:15:00
+----------------------------------------
+Trade Executed:
+Symbol: XAUUSD
+Action: SELL
+Lot Size: 0.01
+Executed Price: 0.0
+Stop-Loss: 3718.32
+Take-Profit: 3697.04
+Timestamp: 2026-11-19 22:30:00
+----------------------------------------
+Trade Executed:
+Symbol: XAUUSD
+Action: SELL
+Lot Size: 0.01
+Executed Price: 0.0
+Stop-Loss: 3697.01
+Take-Profit: 3673.68
+Timestamp: 2026-11-19 23:30:00
+----------------------------------------
+Trade Executed:
+Symbol: XAUUSD
+Action: SELL
+Lot Size: 0.01
+Executed Price: 0.0
+Stop-Loss: 3683.64
+Take-Profit: 3657.87
+Timestamp: 2026-11-20 00:00:00
+----------------------------------------
+Trade Executed:
+Symbol: XAUUSD
+Action: SELL
+Lot Size: 0.01
+Executed Price: 0.0
+Stop-Loss: 3699.84
+Take-Profit: 3670.89
+Timestamp: 2026-11-20 00:45:00
+----------------------------------------
+Trade Executed:
+Symbol: NAS100
+Action: SELL
+Lot Size: 0.1
+Executed Price: 0.0
+Stop-Loss: 26877.3
+Take-Profit: 26444.0
+Timestamp: 2026-11-20 01:15:00
+----------------------------------------
+Trade Executed:
+Symbol: XAUUSD
+Action: SELL
+Lot Size: 0.01
+Executed Price: 0.0
+Stop-Loss: 3685.16
+Take-Profit: 3656.93
+Timestamp: 2026-11-20 01:15:01
+----------------------------------------
+Trade Executed:
+Symbol: NAS100
+Action: SELL
+Lot Size: 0.1
+Executed Price: 0.0
+Stop-Loss: 26754.1
+Take-Profit: 26304.8
+Timestamp: 2026-11-20 04:45:00
+----------------------------------------
+Trade Executed:
+Symbol: XAUUSD
+Action: SELL
+Lot Size: 0.02
+Executed Price: 0.0
+Stop-Loss: 3642.29
+Take-Profit: 3623.49
+Timestamp: 2026-11-20 05:30:00
+----------------------------------------
+Trade Executed:
+Symbol: XAUUSD
+Action: SELL
+Lot Size: 0.01
+Executed Price: 0.0
+Stop-Loss: 3635.58
+Take-Profit: 3612.75
+Timestamp: 2026-11-20 05:45:00
+----------------------------------------
+Trade Executed:
+Symbol: XAUUSD
+Action: SELL
+Lot Size: 0.01
+Executed Price: 0.0
+Stop-Loss: 3642.32
+Take-Profit: 3610.77
+Timestamp: 2026-11-20 07:15:00
+----------------------------------------
+Trade Executed:
+Symbol: XAUUSD
+Action: SELL
+Lot Size: 0.01
+Executed Price: 0.0
+Stop-Loss: 3623.2
+Take-Profit: 3586.9
+Timestamp: 2026-11-20 07:45:00
+----------------------------------------
+Trade Executed:
+Symbol: XAUUSD
+Action: SELL
+Lot Size: 0.01
+Executed Price: 0.0
+Stop-Loss: 3630.48
+Take-Profit: 3585.65
+Timestamp: 2026-11-20 08:30:00
+----------------------------------------
+Trade Executed:
+Symbol: NAS100
+Action: SELL
+Lot Size: 0.1
+Executed Price: 0.0
+Stop-Loss: 26484.5
+Take-Profit: 26247.0
+Timestamp: 2026-11-20 09:00:00
+----------------------------------------
+Trade Executed:
+Symbol: XAUUSD
+Action: SELL
+Lot Size: 0.01
+Executed Price: 0.0
+Stop-Loss: 3613.76
+Take-Profit: 3565.31
+Timestamp: 2026-11-20 09:15:00
+----------------------------------------
+Trade Executed:
+Symbol: XAUUSD
+Action: SELL
+Lot Size: 0.01
+Executed Price: 0.0
+Stop-Loss: 3586.76
+Take-Profit: 3535.38
+Timestamp: 2026-11-20 09:45:00
+----------------------------------------
+Trade Executed:
+Symbol: EURJPY
+Action: SELL
+Lot Size: 0.21
+Executed Price: 0.0
+Stop-Loss: 174.81
+Take-Profit: 174.482
+Timestamp: 2026-11-20 10:00:00
+----------------------------------------
+Trade Executed:
+Symbol: NAS100
+Action: SELL
+Lot Size: 0.2
+Executed Price: 0.0
+Stop-Loss: 26316.3
+Take-Profit: 26092.0
+Timestamp: 2026-11-20 13:15:00
+----------------------------------------
+Trade Executed:
+Symbol: XAUUSD
+Action: SELL
+Lot Size: 0.01
+Executed Price: 0.0
+Stop-Loss: 3541.18
+Take-Profit: 3494.32
+Timestamp: 2026-11-20 13:45:00
+----------------------------------------
+Trade Executed:
+Symbol: XAUUSD
+Action: SELL
+Lot Size: 0.01
+Executed Price: 0.0
+Stop-Loss: 3563.44
+Take-Profit: 3516.58
+Timestamp: 2026-11-20 14:00:00
+----------------------------------------
+Trade Executed:
+Symbol: EURJPY
+Action: SELL
+Lot Size: 0.21
+Executed Price: 0.0
+Stop-Loss: 174.733
+Take-Profit: 174.405
+Timestamp: 2026-11-20 16:30:00
+----------------------------------------
+Trade Executed:
+Symbol: EURJPY
+Action: SELL
+Lot Size: 0.2
+Executed Price: 0.0
+Stop-Loss: 174.557
+Take-Profit: 174.207
+Timestamp: 2026-11-20 17:00:00
+----------------------------------------
+Trade Executed:
+Symbol: NAS100
+Action: SELL
+Lot Size: 0.2
+Executed Price: 0.0
+Stop-Loss: 26283.1
+Take-Profit: 26090.6
+Timestamp: 2026-11-20 17:15:00
+----------------------------------------
+Trade Executed:
+Symbol: NAS100
+Action: SELL
+Lot Size: 0.2
+Executed Price: 0.0
+Stop-Loss: 26175.0
+Take-Profit: 25977.3
+Timestamp: 2026-11-20 17:45:00
+----------------------------------------
+Trade Executed:
+Symbol: EURJPY
+Action: SELL
+Lot Size: 0.19
+Executed Price: 0.0
+Stop-Loss: 174.283
+Take-Profit: 173.905
+Timestamp: 2026-11-20 18:00:00
+----------------------------------------
+Trade Executed:
+Symbol: NAS100
+Action: SELL
+Lot Size: 0.2
+Executed Price: 0.0
+Stop-Loss: 26239.6
+Take-Profit: 26034.6
+Timestamp: 2026-11-20 18:15:00
+----------------------------------------
+Trade Executed:
+Symbol: NAS100
+Action: SELL
+Lot Size: 0.2
+Executed Price: 0.0
+Stop-Loss: 26227.8
+Take-Profit: 26019.3
+Timestamp: 2026-11-20 19:30:00
+----------------------------------------
+Trade Executed:
+Symbol: EURJPY
+Action: SELL
+Lot Size: 0.13
+Executed Price: 0.0
+Stop-Loss: 174.247
+Take-Profit: 173.731
+Timestamp: 2026-11-20 20:00:00
+----------------------------------------
+Trade Executed:
+Symbol: NAS100
+Action: SELL
+Lot Size: 0.2
+Executed Price: 0.0
+Stop-Loss: 26121.9
+Take-Profit: 25913.4
+Timestamp: 2026-11-20 21:00:00
+----------------------------------------
+Trade Executed:
+Symbol: NAS100
+Action: SELL
+Lot Size: 0.1
+Executed Price: 0.0
+Stop-Loss: 25751.3
+Take-Profit: 25321.0
+Timestamp: 2026-11-21 00:45:00
+----------------------------------------
+Trade Executed:
+Symbol: XAUUSD
+Action: SELL
+Lot Size: 0.01
+Executed Price: 0.0
+Stop-Loss: 3523.87
+Take-Profit: 3480.0
+Timestamp: 2026-11-21 02:45:00
+----------------------------------------
+Trade Executed:
+Symbol: NAS100
+Action: SELL
+Lot Size: 0.1
+Executed Price: 0.0
+Stop-Loss: 25446.8
+Take-Profit: 24940.5
+Timestamp: 2026-11-21 03:30:00
+----------------------------------------
+Trade Executed:
+Symbol: EURJPY
+Action: SELL
+Lot Size: 0.22
+Executed Price: 0.0
+Stop-Loss: 174.124
+Take-Profit: 173.814
+Timestamp: 2026-11-21 03:30:01
+----------------------------------------
+Trade Executed:
+Symbol: EURJPY
+Action: SELL
+Lot Size: 0.24
+Executed Price: 0.0
+Stop-Loss: 173.967
+Take-Profit: 173.669
+Timestamp: 2026-11-21 04:00:00
+----------------------------------------
+Trade Executed:
+Symbol: NAS100
+Action: SELL
+Lot Size: 0.1
+Executed Price: 0.0
+Stop-Loss: 25233.3
+Take-Profit: 24851.0
+Timestamp: 2026-11-21 05:00:00
+----------------------------------------
+Trade Executed:
+Symbol: NAS100
+Action: SELL
+Lot Size: 0.1
+Executed Price: 0.0
+Stop-Loss: 25334.5
+Take-Profit: 24913.0
+Timestamp: 2026-11-21 05:15:00
+----------------------------------------

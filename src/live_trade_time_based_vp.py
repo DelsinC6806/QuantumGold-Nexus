@@ -27,6 +27,7 @@ VP_NUM_BINS = 50
 KALMAN_PROCESS_NOISE = 1e-5
 KALMAN_MEASURE_NOISE = 1e-3
 HKT_TZ = ZoneInfo("Asia/Hong_Kong")
+SYMBOL_BLOCKED_SLOTS_HKT = {}
 
 instances = [
     {
